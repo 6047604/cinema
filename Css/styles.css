@@ -1,0 +1,296 @@
+* {
+     margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+     background: #1b1b1f;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+    
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 40px;
+        background: #222227;
+    
+    }
+
+    .logo{
+        align-items: flex-start;
+        height: 100px;
+        width: auto;
+    }
+
+    
+    nav a {
+         margin: 0 15px;
+        color: #ccc;
+        text-decoration: none;
+
+    }
+
+    nav a:hover {
+       color: white;
+    }
+
+    .banner {
+        width: 100%;
+        height: 25vh;
+    }
+      
+      .banner img {
+        height : 100%;
+        width: 100%;
+    }
+
+    .new-items {
+    padding: 40px;
+}
+
+.new-items h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+.new-items h2 span {
+    color: #ccc;
+}
+
+/* MOVIE CARDS */
+.movie-list {
+    display: flex;
+    gap: 20px;
+    
+}
+
+.movie-card {
+    background: #222227;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 220px;
+    padding-bottom: 10px;
+    transition: transform .3s;
+}
+
+.movie-card:hover {
+    transform: scale(1.05);
+}
+
+.movie-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.movie-card h3 {
+    margin: 10px;
+    font-size: 18px;
+}
+
+.genre {
+    margin: 0 10px;
+    font-size: 14px;
+    color: #ff356e;
+}
+
+.rating {
+    margin: 5px 10px;
+    font-size: 14px;
+}
+    
+
+.film-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 30px;
+
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+table th,
+table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+}
+
+table th {
+  background: #222227;
+  color: white;
+}
+
+
+
+.slide {
+    width: 600px;         /* breedte van de slideshow */
+    height: 400px;        /* hoogte van de slideshow */
+    margin: 50px auto;    /* gecentreerd op de pagina */
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #f9f9f9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Artikel binnen de slide */
+.slide article {
+    text-align: center;
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+/* Info tekst */
+.info {
+    font-size: 1.2rem;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Knoppen */
+button {
+    padding: 10px 20px;
+    margin: 0 10px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color:#222227 ;
+    color: white;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: blue;
+}
+
+/* Positie van knoppen */
+#next {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+}
+
+#prev {
+    position: absolute;
+    left: 20px;
+    bottom: 20px;
+}
+
+
+.profiel {
+    text-align: center;
+     max-width: 400px;
+    margin: 40px auto;
+    padding: 15px 20px;
+    background-color: #222227;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.welkom {
+    display: block;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    text-align: center;
+    color: white;
+}
+
+/* Formulier secties */
+.gegevens p {
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 8px;
+    color: white;
+}
+
+/* Labels en inputs */
+.gegevens label {
+    font-size: 0.9rem;
+    margin-bottom: 3px;
+    display: block;
+}
+
+.gegevens input[type="text"],
+.gegevens input[type="password"] {
+    width: 100%;
+    padding: 7px 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    box-sizing: border-box;
+}
+
+/* Knoppen */
+.gegevens input[type="submit"] {
+    width: 100%;
+    padding: 8px;
+    background-color: #007bff;
+    color: white;
+    font-size: 0.9rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.gegevens input[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+/* Placeholder kleur */
+::placeholder {
+    color: #aaa;
+    font-size: 0.9rem;
+}
+
+
+/* Form container met jouw classnaam */
+form.inloggen{
+    background-color: #222227;
+    padding: 20px 25px;
+    border-radius: 8px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+}
+
+/* Input velden */
+form.inloggen input[type="text"],
+form.inloggen input[type="password"] {
+    padding: 8px 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 0.95rem;
+}
+
+/* Submit knop */
+form.inloggen input[type="submit"] {
+    padding: 8px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    transition: background-color 0.2s;
+}
+
+form.inloggen input[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+/* Placeholder styling */
+form.inloggen ::placeholder {
+    color: #aaa;
+    font-size: 0.9rem;
+}
